@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d32">
+<title>Ôn tập Pháp luật TMĐT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="brandmark">PL</div><div><strong>Ôn tập Pháp luật TMĐT</strong><small>Ngân hàng câu hỏi của Dương</small></div></div><span class="top-pill">Học mọi lúc · Không giới hạn thời gian</span></header>
+<main class="wrap">
+<section id="home" class="hero">
+ <div class="eyebrow">CÙNG HỌC · CÙNG TIẾN BỘ</div><h1>Chọn bài học và bắt đầu ôn luyện</h1>
+ <p class="intro">Luyện từng câu, nhận phản hồi ngay và xem đáp án theo tài liệu Word.</p>
+ <div class="panel setup">
+  <label for="scope">Phạm vi ôn tập</label>
+  <select id="scope"><option value="all">Tổng hợp cả 3 bài</option><option value="1">Bài 1 · Pháp luật thương mại điện tử</option><option value="2">Bài 2 · Thương nhân và hoạt động TMĐT</option><option value="3">Bài 3 · Giao dịch và chữ ký số</option></select>
+  <div class="setup-bottom"><span id="countLabel">94 câu có thể luyện tập</span><label class="switchline"><input type="checkbox" id="shuffle" checked> Trộn thứ tự câu hỏi</label></div>
+  <button class="primary" id="start">Bắt đầu ôn tập <span>→</span></button>
+ </div>
+ <div class="stats">
+  <div class="stat"><b id="totalStat">94</b><span>Câu hỏi đã trích xuất</span></div>
+  <div class="stat"><b>05</b><span>Dạng câu hỏi</span></div>
+  <div class="stat"><b>03</b><span>Bài học</span></div>
+ </div>
+ <div class="notice" id="sourceNotice"><b>Lưu ý khi đối chiếu tài liệu:</b> 1 câu đang tạm loại khỏi lượt ôn vì file Word để trống phương án D và không đánh dấu đáp án.</div>
+</section>
+<section id="quiz" class="quiz hidden">
+ <div class="quizhead"><button class="back" id="back">← Danh sách bài</button><div class="progressmeta"><span id="progressText">Câu 1 / 10</span><span id="lessonText">Bài 1</span></div><div class="progress"><div id="progressFill"></div></div></div>
+ <article class="question-card">
+  <div class="qmeta"><span id="qType" class="typechip">CHỌN 1 ĐÁP ÁN</span><span id="qNumber" class="qnumber">Bài 1 · Câu 1</span></div>
+  <h2 id="stem"></h2><div id="interaction"></div><div id="feedback" class="feedback hidden" aria-live="polite"></div>
+  <div class="actions"><button class="secondary" id="prev">← Câu trước</button><div class="actionright"><button class="secondary" id="check">Kiểm tra đáp án</button><button class="primary hidden" id="next">Tiếp tục →</button></div></div>
+ </article>
+ <div class="quizfoot"><button class="textbutton" id="shuffleNow">⤨ Trộn lại câu hỏi</button><span>Không tính giờ · Có thể dừng bất cứ lúc nào</span></div>
+</section>
+<section id="done" class="done hidden"><div class="doneicon">✓</div><h1>Hoàn thành lượt ôn tập!</h1><p id="doneText"></p><button class="primary" id="again">Làm lượt khác</button><button class="back" id="homeBtn">Về danh sách bài</button></section>
+<footer>Ôn tập dựa trên tài liệu Word do người học cung cấp · Dữ liệu được lưu trong website tĩnh</footer>
+</main>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>
